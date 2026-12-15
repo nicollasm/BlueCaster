@@ -1,5 +1,8 @@
 # BlueCaster
 
+> **Fork experiment for Windows 11 x64 and Sony WH-1000XM5**
+> [Native A2DP lab build and validation](tools/native-a2dp/README.md) targets the headset profiles while Windows owns the radio. This CLI prototype needs a separately signed driver for hardware testing. No driver is installed by the build. The regular GUI described below still uses WinUSB.
+
 **Hi-Fi Bluetooth audio for Windows.** BlueCaster turns your Bluetooth adapter into a Hi-Fi audio transmitter. It streams Hi-Fi codecs like **LDAC@96 kHz**, **LHDC V5@192 kHz** and **aptX Adaptive** to your headphones and earbuds. Windows doesn't support any of these codecs on its own.
 
 - **Works with the Bluetooth you already have.** The built-in Intel, Realtek or MediaTek Bluetooth on many laptops works, and so does an inexpensive USB dongle. BlueCaster takes over the adapter, and one click gives it back to Windows.

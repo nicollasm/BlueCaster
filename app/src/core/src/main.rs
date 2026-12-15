@@ -5,6 +5,7 @@
 //! `--quit` asks a running core to exit (the installer uses it).
 //! `--resync` asks a running core to restart its A2DP stream (a shortcut
 //! key's target: headphones that grew their buffer drop the delay).
+//! `--native-a2dp` controls the foreground native A2DP backend.
 //! `--headless` runs the core without a tray of its own: the session agent
 //! shows it (what a Windows service will host).
 
@@ -41,6 +42,10 @@ mod zip;
 
 fn main() {
     let args: Vec<String> = std::env::args().skip(1).collect();
+    if args.first().map(String::as_str) == Some(bluecaster_native::NATIVE_ARG) {
+        win_sys::console::attach_parent();
+        std::process::exit(bluecaster_native::run(&args[1..]));
+    }
     // The keyboards and mice guard (win_sys::hid_guard), started by a core
     // that passes their input to Windows: no logs, no settings, no window
     if args.first().map(String::as_str) == Some(win_sys::hid_guard::GUARD_ARG) {

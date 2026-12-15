@@ -19,6 +19,7 @@ le-game-codec = ["bluecaster-core/le-game-codec", "pipeline/le-game-codec"]
 
 [dependencies]
 bluecaster-core.workspace = true
+bluecaster-native.workspace = true
 bt-host.workspace = true
 # cli.rs: --le-probe (advertising data, BASS receive states)
 le-audio.workspace = true

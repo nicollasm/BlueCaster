@@ -11,6 +11,7 @@ members = [
     "app/src/crates/ssc-sys",
     "app/src/crates/lc3-sys",
     "app/src/crates/win-sys",
+    "app/src/crates/native-a2dp",
     "app/src/crates/hci-transport",
     "app/src/crates/codec",
     "app/src/crates/le-game-codec",
@@ -61,6 +62,7 @@ a2dp-sink = { path = "app/src/crates/a2dp-sink" }
 pipeline = { path = "app/src/crates/pipeline", default-features = false }
 bluecaster-core = { path = "app/src/crates/core", default-features = false }
 win-sys = { path = "app/src/crates/win-sys" }
+bluecaster-native = { path = "app/src/crates/native-a2dp" }
 audio-capture = { path = "app/src/crates/audio-capture" }
 ipc = { path = "app/src/crates/ipc" }
 le-audio = { path = "app/src/crates/le-audio" }
